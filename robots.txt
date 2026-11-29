@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://elwynsiaa.github.io/lb-win/sitemap.xml
+Sitemap: https://zandm7.github.io/lb-win/sitemap.xml
