@@ -1,15 +1,15 @@
 # LB-Win: Unofficial Windows Builds
 
-[![Build win32 (.exe)](https://github.com/Elwynsiaa/lb-win/actions/workflows/build-windows-exe.yml/badge.svg)](https://github.com/Elwynsiaa/lb-win/actions/workflows/build-windows-exe.yml)
-[![Latest Release](https://img.shields.io/github/v/release/Elwynsiaa/lb-win?include_prereleases&color=blue&label=latest%20build)](https://github.com/Elwynsiaa/lb-win/releases)
-[![Web Directory](https://img.shields.io/badge/Website-GitHub%20Pages-181717?logo=github&logoColor=white)](https://elwynsiaa.github.io/lb-win/)
+[![Build win32 (.exe)](https://github.com/zandm7/lb-win/actions/workflows/build-windows-exe.yml/badge.svg)](https://github.com/zandm7/lb-win/actions/workflows/build-windows-exe.yml)
+[![Latest Release](https://img.shields.io/github/v/release/zandm7/lb-win?include_prereleases&color=blue&label=latest%20build)](https://github.com/zandm7/lb-win/releases)
+[![Web Directory](https://img.shields.io/badge/Website-GitHub%20Pages-181717?logo=github&logoColor=white)](https://zandm7.github.io/lb-win/)
 [![Upstream](https://img.shields.io/badge/Upstream-LadybirdBrowser%2Fladybird-ff69b4)](https://github.com/LadybirdBrowser/ladybird)
 
 Unofficial repository providing **automated native Windows (`x86_64`) binaries** based on the [Ladybird](https://github.com/LadybirdBrowser/ladybird) web browser engine. 
 
 These builds are compiled directly from the upstream `master` branch using GitHub Actions on a weekly schedule.
 
-🌐 **Browse and download builds online:** [https://elwynsiaa.github.io/lb-win/](https://elwynsiaa.github.io/lb-win/)
+🌐 **Browse and download builds online:** [https://zandm7.github.io/lb-win/](https://zandm7.github.io/lb-win/)
 
 ---
 
@@ -21,7 +21,7 @@ These builds are compiled directly from the upstream `master` branch using GitHu
 ## ⬇️ Downloads
 
 You can download the packaged `.zip` builds directly via:
-* **Web UI:** [elwynsiaa.github.io/lb-win](https://elwynsiaa.github.io/lb-win/)
+* **Web UI:** [zandm7.github.io/lb-win](https://zandm7.github.io/lb-win/)
 * **GitHub Releases:** **[Releases](../../releases)** page
 
 ### Build Details
@@ -32,7 +32,7 @@ You can download the packaged `.zip` builds directly via:
 
 ## 🚀 Getting Started
 
-1. Download `Ladybird-Windows-Release.zip` from the [Web Directory](https://elwynsiaa.github.io/lb-win/) or [Releases](../../releases).
+1. Download `Ladybird-Windows-Release.zip` from the [Web Directory](https://zandm7.github.io/lb-win/) or [Releases](../../releases).
 2. Extract the `.zip` archive to a folder on your PC.
 3. Open the extracted folder and launch `bin/Ladybird.exe`.
 
