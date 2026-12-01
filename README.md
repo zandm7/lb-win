@@ -7,7 +7,7 @@
 
 Unofficial repository providing **automated native Windows (`x86_64`) binaries** based on the [Ladybird](https://github.com/LadybirdBrowser/ladybird) web browser engine. 
 
-These builds are compiled directly from the upstream `master` branch using GitHub Actions on a weekly schedule.
+These builds are compiled directly from the upstream `master` branch using GitHub Actions on a daily schedule.
 
 🌐 **Browse and download builds online:** [https://zandm7.github.io/lb-win/](https://zandm7.github.io/lb-win/)
 
@@ -25,7 +25,7 @@ You can download the packaged `.zip` builds directly via:
 * **GitHub Releases:** **[Releases](../../releases)** page
 
 ### Build Details
-* **Cadence:** Weekly automated builds (Every Sunday at 00:00 UTC) + manual trigger on demand.
+* **Cadence:** Daily automated builds (Every Sunday at 00:00 UTC) + manual trigger on demand.
 * **Artifact:** `Ladybird-Windows-Release.zip` (contains the browser binary and bundled runtime DLLs / Qt plugins).
 
 ---
